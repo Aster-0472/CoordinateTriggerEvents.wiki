@@ -6,8 +6,8 @@ CoordinateTriggerEvents provides GTFO level designers with a lightweight and con
 
 The plugin can trigger events based on the following actions:
 
-Players entering, staying inside, or leaving a specified coordinate area
-Players entering, staying inside, or leaving a specified Zone / Area override
-Players activating, leaving, or all entering a bioscan
-Players picking up, dropping, holding, or placing a big pickup item
-Players using, leaving, continuously using, or remaining exited from a terminal
+- Players entering, staying inside, or leaving a specified coordinate area
+- Players entering, staying inside, or leaving a specified Zone / Area override
+- Players activating, leaving, or all entering a bioscan
+- Players picking up, dropping, holding, or placing a big pickup item
+- Players using, leaving, continuously using, or remaining exited from a terminal

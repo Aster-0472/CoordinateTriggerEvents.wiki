@@ -1,4 +1,3 @@
-# Radius Trigger
 
 Creates a spherical trigger area at a world position.
 ````

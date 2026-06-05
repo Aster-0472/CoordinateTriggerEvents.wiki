@@ -1,4 +1,4 @@
-CoordinateTrigger Event true/false :
+Turn on or off the event trigger true/false :
 ````
 {
   "Type": "SetTriggerEnabled",

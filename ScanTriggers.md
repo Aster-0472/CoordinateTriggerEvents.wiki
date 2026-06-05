@@ -12,12 +12,22 @@ Available scan trigger modes:
 * OnAllPlayersExitedScan
 ````
 {
-  "ID": "scan_1_activated",
+  "ID": "Test_Scan_Activated",
   "TriggerMode": "OnScanActivated",
   "Enabled": true,
   "Index": 0,
   "Cooldown": 1.0,
   "RequireAlivePlayers": true,
-  "Events": []
+  "Events": []，
+  "UsePlayerCountEvents": false, 
+  "PlayerCountEvents": { 
+  "1": [],
+  "2": [],
+  "3": [],
+  "4": [] 
+ }, 
+  "UseTriggerCycleEvents": false,
+  "TriggerCycleCount": 0,
+  "TriggerCycleEvents": []
 }
 ````

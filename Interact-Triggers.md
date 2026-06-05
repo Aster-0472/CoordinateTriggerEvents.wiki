@@ -28,7 +28,10 @@ The Index field should match the BigPickup index printed in the BepInEx log.
  "Enabled": true, 
  "Index": 0,
  "Cooldown": 1.0,
- "Events": [] 
+ "Events": [],
+ "UsePickupDropCycleEvents": false, 
+ "PickupDropCycleCount": 0, 
+ "PickupDropCycleEvents": [] 
 }
 ````
 
@@ -62,6 +65,6 @@ Format:
  "Enabled": true, 
  "TerminalSelector": "[TERMINAL_0_0_0_0]",
  "Cooldown": 1.0, 
- "Events": [] 
+ "Events": []
  }
 ````

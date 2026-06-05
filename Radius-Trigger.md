@@ -15,7 +15,17 @@ Creates a spherical trigger area at a world position.
   "Cooldown": 1.0,
   "RequireAlivePlayers": true,
   "DebugVisible": true,
-  "Events": []
+  "Events": [],
+  "UsePlayerCountEvents": false,         
+  "PlayerCountEvents": { 
+  "1": [], 
+  "2": [], 
+  "3": [], 
+  "4": [] 
+  }, 
+  "UseTriggerCycleEvents": false, 
+  "TriggerCycleCount": 0, 
+  "TriggerCycleEvents": []
 }
 ````
 
@@ -35,7 +45,17 @@ Creates a trigger area that covers a whole Zone.
  "Cooldown": 1.0,
  "RequireAlivePlayers": true,
  "DebugVisible": true,
- "Events": [] 
+ "Events": [],
+  "UsePlayerCountEvents": false,         
+  "PlayerCountEvents": { 
+  "1": [], 
+  "2": [], 
+  "3": [], 
+  "4": [] 
+  }, 
+  "UseTriggerCycleEvents": false, 
+  "TriggerCycleCount": 0, 
+  "TriggerCycleEvents": [] 
 }
 ````
 
@@ -56,7 +76,17 @@ Creates a trigger area that covers a specific Area inside a Zone.
  "Cooldown": 1.0,
  "RequireAlivePlayers": true,
  "DebugVisible": true,
- "Events": [] 
+ "Events": [],
+  "UsePlayerCountEvents": false,         
+  "PlayerCountEvents": { 
+  "1": [], 
+  "2": [], 
+  "3": [], 
+  "4": [] 
+  }, 
+  "UseTriggerCycleEvents": false, 
+  "TriggerCycleCount": 0, 
+  "TriggerCycleEvents": [] 
 }
 ````
 
@@ -79,9 +109,23 @@ Available trigger modes:
 
 ***
 *  "Cooldown": 1.0,
-// Built-in cooldown.Required for continuous trigger modes. Minimum value for continuous trigger modes is 1.0.
+
+
+  Built-in cooldown.Required for continuous trigger modes. Minimum value for continuous trigger modes is 1.0.
 
 *  "RequireAlivePlayers": true,
-// Downed players are not counted.
+
+
+  Downed players are not counted.
 *  "DebugVisible": true,
-// Enables debug visibility for this trigger.
+
+
+  Enables debug visibility for this trigger.
+
+* "UsePlayerCountEvents": false,
+         
+ If true, only executes the event group in PlayerCountEvents matching the player count.
+ If false, executes Events.
+* "UseTriggerCycleEvents": false,
+
+When the player's event-triggering actions reach the set limit, additional events are triggered

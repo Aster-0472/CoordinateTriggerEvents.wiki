@@ -1,4 +1,4 @@
-Turn on or off the event trigger true/false :
+Turn on or off the Event Trigger true/false :
 ````
 {
   "Type": "SetTriggerEnabled",

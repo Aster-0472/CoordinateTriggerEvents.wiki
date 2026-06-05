@@ -31,3 +31,37 @@ The Index field should match the BigPickup index printed in the BepInEx log.
  "Events": [] 
 }
 ````
+
+***
+
+Terminal Triggers
+
+Terminal triggers execute WardenEvents when a terminal is used, exited, continuously used, or remains exited after being used.
+
+Available trigger modes:
+
+* OnTerminalUse
+* OnTerminalUnused
+* OnTerminalUsing
+* OnTerminalExited
+
+Recommended terminal selector format:
+
+"TerminalSelector": "[TERMINAL_0_0_0_0]"
+
+Format:
+
+[TERMINAL_DimensionIndex_LayerIndex_ZoneLocalIndex_TerminalIndexInZone]
+
+
+````
+{ 
+ "ID": "terminal_use", 
+ "TargetType": "Terminal", 
+ "TriggerMode": "OnTerminalUse", 
+ "Enabled": true, 
+ "TerminalSelector": "[TERMINAL_0_0_0_0]",
+ "Cooldown": 1.0, 
+ "Events": [] 
+ }
+````

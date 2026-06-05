@@ -2,7 +2,7 @@ Welcome to the CoordinateTriggerEvents wiki!
 
 Plugin Overview
 
-CoordinateTriggerEvents provides GTFO level designers with a lightweight and configurable “event trigger layer” that converts real player actions inside an expedition into WardenEvents. It does not replace GTFO’s vanilla Objective system, nor does it replace plugins such as EOS, AWO, or ECC. Instead, it supplements trigger scenarios that those systems cannot directly cover.
+CoordinateTriggerEvents provides GTFO level designers with a lightweight and configurable “event trigger layer” that converts real player actions inside an expedition into WardenEvents. It does not replace GTFO’s vanilla Objective system, nor does it replace plugins such as EOS or AWO. Instead, it supplements trigger scenarios that those systems cannot directly cover.
 
 The plugin can trigger events based on the following actions:
 

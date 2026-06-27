@@ -22,17 +22,27 @@ The Index field should match the BigPickup index printed in the BepInEx log.
 ***
 ````
 {
- "ID": "bigpickup_1_pickup", 
- "TargetType": "BigPickup", 
- "TriggerMode": "OnBigPickupPickup",
- "Enabled": true, 
- "Index": 0,
- "Cooldown": 1.0,
- "Events": [],
- "UsePickupDropCycleEvents": false, 
- "PickupDropCycleCount": 0, 
- "PickupDropCycleEvents": [] 
-}
+      "ID": "bigpickup_pickup",
+      "Enabled": true,
+      "TargetType": "BigPickup",
+      "TriggerMode": "OnBigPickupPickup",
+      "Index": 0,
+      "Cooldown": 1.0,
+      "UseTriggerArea": true,
+      "TriggerArea": {
+        "DimensionIndex": 0,
+        "Layer": 0,
+        "LocalIndex": 0,
+        "Count": -1
+      },
+      "Events": [],
+      "PlayerTriggerEvents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    }
 ````
 
 ***

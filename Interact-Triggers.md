@@ -19,10 +19,16 @@ Available trigger modes:
 * OnBigPickupPlaced
 
 The Index field should match the BigPickup index printed in the BepInEx log.
+
+UseTriggerArea:limits the effective range of an interaction trigger. When enabled, the event only fires if the BigPickup is located inside the specified area. It is commonly used to make BigPickup triggers work only within a specific Zone, Area, or radius range.
+
+PlayerTriggerEvents： Defines events triggered when different player slots pick up or drop a BigPickup. "1" represents player slot 1, and so on.
+
+UsePickupDropCycleEvents： is used to detect player behavior patterns. For BigPickup triggers, it usually means that an additional event group will be triggered after the player drops the BigPickup a specified number of times.
 ***
 ````
 {
-      "ID": "bigpickup_pickup",
+     "ID": "bigpickup_pickup",
       "Enabled": true,
       "TargetType": "BigPickup",
       "TriggerMode": "OnBigPickupPickup",
@@ -35,12 +41,16 @@ The Index field should match the BigPickup index printed in the BepInEx log.
         "LocalIndex": 0,
         "Count": -1
       },
-      "Events": [],
       "PlayerTriggerEvents": {
         "1": [],
         "2": [],
         "3": [],
         "4": []
+      },
+      "UsePickupDropCycleEvents": false,
+      "PickupDropCycleCount": 1,
+      "PickupDropCycleEvents": [],
+      "Events": []
       }
     }
 ````

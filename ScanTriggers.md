@@ -9,7 +9,6 @@ Available scan trigger modes:
 * OnAllPlayersEnterScan
 * OnAllPlayersInsideScan
 * OnAllPlayersExitScan
-* OnAllPlayersExitedScan
 ````
 {
   "ID": "Test_Scan_Activated",

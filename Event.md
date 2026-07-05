@@ -2,14 +2,14 @@ Turn on or off the Event Trigger true/false :
 ````
 {
   "Type": 700,
-  "TargetID": "Test_Trigger",//Use Trigger ID
-  "Enabled": false
+  "WorldEventObjectFilter": "ID",//Use Trigger ID
+  "Enabled": true,
 }
 ````
 
 ````
 {
   "Type": 700,
-  "TargetID": "Test_Trigger",//Use Trigger ID
-  "Enabled": true
+  "WorldEventObjectFilter": "ID",//Use Trigger ID
+  "Enabled": false,
 }

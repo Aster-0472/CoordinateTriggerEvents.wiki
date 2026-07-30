@@ -4,7 +4,6 @@ InteractTriggers are used for interaction-based triggers.
 Available target types:
 
 * BigPickup
-* Terminal
 
 ***
 BigPickup Triggers
